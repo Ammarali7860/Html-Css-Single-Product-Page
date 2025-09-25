@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@100..900&display=swap" rel="stylesheet">
+
+    <title>Document</title>
+</head>
+
+<body>
+    <header class="header-container body-margin">
+        <div class="logo-container">
+            <div id="nav-menu-icon" class="responsive-menu-container">
+                <img id="menu-icon" src="./image/icon-menu.svg" alt="" srcset="">
+            </div>
+            <div id="responsive-menu-container"class="responsive-menu-links-container">
+                <div class="responsive-inner-container">
+                <div id="menu-close-icon" class="menu-close-btn">
+                    <span  class="menu-close-icon">
+                        <img src="./image/icon-close.svg" alt="" srcset="">
+                    </span>
+                </div>
+                <div class="responsive-menu">
+                <a href="#">Collection</a>
+                <a href="#">Men</a>
+                <a href="#">Women</a>
+                <a href="#">About</a>
+                <a href="#">Contact</a>
+            </div>
+            </div>
+            </div>
+            <div class="header">
+                <a href="#">
+                    <img src="./image/logo.svg" alt="" srcset="">
+                </a>
+            </div>
+            <div class="menu-link">
+                <a class="active-link" href="#">Collection</a>
+                <a href="#">Men</a>
+                <a href="#">Women</a>
+                <a href="#">About</a>
+                <a href="#">Contact</a>
+            </div>
+        </div>
+        <div class="cart-icon-container">
+            <a href="#">
+                <img src="./image/icon-cart.svg" alt="">
+            </a>
+            <a class="nav-avatar" href="#">
+                <img class="nav-avatar" src="./image/image-avatar.png" alt="">
+            </a>
+
+            <div class="cart-item-container">
+                <div class="cart-container-heading">
+                    <h4>Cart</h4>
+                </div>
+                <div id="empty-cart" class="cart-item-area">
+                    <span>Your Cart is Empty</span>
+                </div>
+                <div id="filled-cart" class="cart-item-area cart-item-area-filled ">
+                    <div id="cart-products">
+                         <div class="checkout-container">
+                        <div class="add-to-cart-container checkout-btn-container">
+                            <button>Checkout</button>
+                        </div>
+                    </div>
+
+                    </div>
+                    <div class="checkout-container">
+                        <div class="add-to-cart-container checkout-btn-container">
+                            <button>Checkout</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+        </div>
+
+    </header>
+
+    <!-- Main Container -->
+    <section class="main-container body-margin">
+        <div class="right-container">
+            <div class="gallery">
+                <div class="main-image">
+                    <span id="responsive-previous-icon" class="responsive-next-previous-icon responsive-previous-icon"><img
+                                src="./image/icon-previous.svg" alt="" srcset=""></span>
+                    <img id="current-img" src="./image/image-product-1.jpg" alt="" srcset="">
+                    <span id="responsive-next-icon" class="responsive-next-previous-icon responsive-next-icon"><img src="./image/icon-next.svg"
+                                alt="" srcset=""></span>
+                </div>
+                <div id="lightbox" class="lightbox">
+                    <span id="close-icon" class="close-icon">
+                        <img src="./image/icon-close.svg" alt="" srcset="">
+                    </span>
+                    <div class="lightbox-content">
+                        <span id="previous-icon" class="next-previous-icon previous-icon"><img
+                                src="./image/icon-previous.svg" alt="" srcset=""></span>
+                        <img id="light-box-current-img" class="lightbox-main-img" src="./image/image-product-1.jpg"
+                            alt="" srcset="">
+                        <span id="next-icon" class="next-previous-icon next-icon"><img src="./image/icon-next.svg"
+                                alt="" srcset=""></span>
+                        <div class="lightbox-thumb-images ">
+                            <img class="hoveropacity active" src="./image/image-product-1-thumbnail.jpg" alt=""
+                                data-large="http://127.0.0.1:5500/image/image-product-1.jpg" srcset="">
+                            <img class="hoveropacity" src="./image/image-product-2-thumbnail.jpg" alt=""
+                                data-large="http://127.0.0.1:5500/image/image-product-2.jpg" srcset="">
+                            <img class="hoveropacity" data-large="http://127.0.0.1:5500/image/image-product-3.jpg"
+                                src="./image/image-product-3-thumbnail.jpg" alt="" srcset="">
+                            <img class="hoveropacity" data-large="http://127.0.0.1:5500/image/image-product-4.jpg"
+                                src="./image/image-product-4-thumbnail.jpg" alt="" srcset="">
+                        </div>
+                    </div>
+                    <!-- <div class="lightbox-thumb-images ">
+                        <img class="hoveropacity active" src="./image/image-product-1-thumbnail.jpg" alt=""
+                            data-large="./image/image-product-1.jpg" srcset="">
+                        <img class="hoveropacity" src="./image/image-product-2-thumbnail.jpg" alt=""
+                            data-large="./image/image-product-2.jpg" srcset="">
+                        <img class="hoveropacity" data-large="./image/image-product-3.jpg"
+                            src="./image/image-product-3-thumbnail.jpg" alt="" srcset="">
+                        <img class="hoveropacity" data-large="./image/image-product-4.jpg"
+                            src="./image/image-product-4-thumbnail.jpg" alt="" srcset="">
+                    </div> -->
+                </div>
+                <div class="thumb-images ">
+                    <img class="hoveropacity active" src="./image/image-product-1-thumbnail.jpg" alt=""
+                        data-large="./image/image-product-1.jpg" srcset="">
+                    <img class="hoveropacity" src="./image/image-product-2-thumbnail.jpg" alt=""
+                        data-large="./image/image-product-2.jpg" srcset="">
+                    <img class="hoveropacity" data-large="./image/image-product-3.jpg"
+                        src="./image/image-product-3-thumbnail.jpg" alt="" srcset="">
+                    <img class="hoveropacity" data-large="./image/image-product-4.jpg"
+                        src="./image/image-product-4-thumbnail.jpg" alt="" srcset="">
+                </div>
+            </div>
+        </div>
+        <div class="left-container">
+            <div class="main-content">
+                <h4>
+                    SNEAKER COMPANY
+                </h4>
+                <h1 id="product-title">
+                    Fall Limited Edition<br> Sneakers
+                </h1>
+                <p>
+                    These low-profile sneakers are your perfect casual wear companion.
+                    Featuring a durable rubber outer sole, they'll withstand everything
+                    the weather can offer.
+                </p>
+                <div class="prices">
+                    <div class="current-price-container"><span id="price" class="current-price">
+                        $125.00
+                    </span>
+                    <div class="discount-tag">
+                        <span>
+                            50%
+                        </span>
+                    </div></div>
+                    <div><span class="old-price desktop-old-price">$250.00</span></div>
+
+                </div>
+                <span class="old-price responsive-old-price ">$250.00</span>
+
+                <div class="shop-btns">
+                    <div class="quantity-btns-container">
+                        <button class="quantity-btn minus-btn"><img src="./image/icon-minus.svg" alt=""
+                                srcset=""></button>
+                        <span id="product-quantity" class="quantity">1</span>
+                        <button class="quantity-btn plus-btn"><img src="./image/icon-plus.svg" alt=""
+                                srcset=""></button>
+                    </div>
+                    <div id="add-product-btn" class="add-to-cart-container">
+                        <button><img src="./image/icon-cart.svg" alt="">
+                            Add To Cart</button>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
